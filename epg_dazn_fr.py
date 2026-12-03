@@ -36,7 +36,7 @@ CHANNELS = [
         "id": "disneypluslaliga",
         "name": "Disney+ LaLiga",
         "competition": "PD",
-        "logo": "https://raw.githubusercontent.com/ayoubboukous27/Dazn-france-epg/refs/heads/main/Logo/espn.png",
+        "logo": "https://raw.githubusercontent.com/ayoubboukous27/Dazn-france-epg/refs/heads/main/Logo/1796296761933.png",
         "poster": "https://raw.githubusercontent.com/ayoubboukous27/Dazn-france-epg/refs/heads/main/Logo/disney_poster.png",
         "league_label": "LaLiga",
         "default_title": "Couverture complète de LaLiga: Résumés, Analyse et Commentaire d'Experts",
